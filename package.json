@@ -6,7 +6,8 @@
     "build": "hexo generate",
     "clean": "hexo clean",
     "deploy": "hexo deploy",
-    "server": "hexo server"
+    "server": "hexo server",
+    "postinstall": "patch-package"
   },
   "hexo": {
     "version": "6.3.0"
@@ -58,5 +59,12 @@
     "markdown-it-sup": "^1.0.0",
     "markdown-it-task-checkbox": "^1.0.6",
     "pjax": "^0.2.8"
+  },
+  "overrides": {
+    "parse5": "^8.1.1",
+    "domutils": "^4.1.0"
+  },
+  "devDependencies": {
+    "patch-package": "^8.0.1"
   }
 }

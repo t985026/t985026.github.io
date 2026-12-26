@@ -1,0 +1,13 @@
+diff --git a/node_modules/css-select/lib/index.js b/node_modules/css-select/lib/index.js
+index 0dc6da0..1b176cd 100644
+--- a/node_modules/css-select/lib/index.js
++++ b/node_modules/css-select/lib/index.js
+@@ -27,7 +27,7 @@ var __importDefault = (this && this.__importDefault) || function (mod) {
+ };
+ Object.defineProperty(exports, "__esModule", { value: true });
+ exports.aliases = exports.pseudos = exports.filters = exports.is = exports.selectOne = exports.selectAll = exports.prepareContext = exports._compileToken = exports._compileUnsafe = exports.compile = void 0;
+-var DomUtils = __importStar(require("domutils"));
++var DomUtils = Object.assign({}, __importStar(require("domutils")), { isTag: function (elem) { return elem.type === "tag" || elem.type === "script" || elem.type === "style"; } });
+ var boolbase_1 = __importDefault(require("boolbase"));
+ var compile_js_1 = require("./compile.js");
+ var subselects_js_1 = require("./pseudo-selectors/subselects.js");
